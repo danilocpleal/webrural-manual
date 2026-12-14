@@ -108,35 +108,67 @@
   <a href="#tela">2. Conhecendo a tela</a>
   <a class="sub" href="#painel">Painel</a>
   <a href="#padroes">3. Como as telas funcionam</a>
-  <p>Cadastros</p>
+  <p>Geral: cadastros</p>
   <a href="#cadastros">4. Cadastros</a>
   <a class="sub" href="#clientes">Clientes</a>
   <a class="sub" href="#propriedades">Propriedades rurais</a>
   <a class="sub" href="#plano">Plano de contas rural</a>
   <a class="sub" href="#empresa">Empresa</a>
   <a class="sub" href="#lista-cadastros">Os demais cadastros</a>
-  <p>Movimentação</p>
+  <p>Livro Caixa e Pecuária</p>
   <a href="#caixa">5. Caixa rural</a>
   <a href="#proprietarios">6. Lançamentos dos proprietários</a>
   <a href="#zeramento">7. Zeramento de receitas e despesas</a>
   <a href="#recalculo">8. Recálculo de saldos</a>
   <a href="#gado">9. Movimento do gado</a>
   <a href="#gado-proprietario">10. Gado por proprietário</a>
-  <p>Relatórios</p>
+  <p>Geral: relatórios</p>
   <a href="#relatorios">11. Relatórios</a>
   <a class="sub" href="#lista-relatorios">O que cada relatório mostra</a>
-  <p>Arquivos</p>
+  <a class="sub" href="#paineis">Painéis gerenciais</a>
+  <p>Geral: importações e LCDPR</p>
   <a href="#planilha">12. Importar planilha</a>
   <a href="#nfe">13. Importar XML de NF-e</a>
   <a href="#lcdpr">14. Gerar arquivo do LCDPR</a>
+  <a href="#financeiro">15. Financeiro</a>
+  <a class="sub" href="#titulos">Contas a pagar e a receber</a>
+  <a class="sub" href="#conciliacao">Conciliação bancária</a>
+  <a class="sub" href="#financiamentos">Financiamentos rurais</a>
+  <a class="sub" href="#fluxo-caixa">Fluxo de caixa projetado</a>
+  <a class="sub" href="#orcamento">Orçado x realizado</a>
+  <p>Escritório</p>
+  <a href="#escritorio">16. Escritório com vários clientes</a>
+  <a class="sub" href="#painel-escritorio">Painel do escritório e prazos</a>
+  <a class="sub" href="#checklist">Checklist mensal</a>
+  <a class="sub" href="#envio-relatorios">Enviar relatórios ao cliente</a>
+  <a class="sub" href="#portal-produtor">Portal do produtor</a>
+  <p>Produção, lavoura, pecuária e frota</p>
+  <a href="#operacao">17. Rotinas operacionais</a>
+  <a class="sub" href="#atividades">Atividades, safras e talhões</a>
+  <a class="sub" href="#resultado-atividades">Resultado por atividade</a>
+  <a class="sub" href="#livro-caixa-operacoes">Lançar no livro caixa</a>
+  <a class="sub" href="#estoque-insumos">Estoque de insumos</a>
+  <a class="sub" href="#rebanho">Rebanho individual</a>
+  <a class="sub" href="#maquinas">Máquinas e equipamentos</a>
+  <a class="sub" href="#mao-obra">Mão de obra</a>
+  <a class="sub" href="#chuvas">Chuvas</a>
+  <a href="#fiscal-comercial">18. Fiscal, comercialização e campo</a>
+  <a class="sub" href="#funrural">Funrural e Senar</a>
+  <a class="sub" href="#documentos-imovel">Documentos do imóvel</a>
+  <a class="sub" href="#comercializacao">Contratos, CPR e cotações</a>
+  <a class="sub" href="#orcamento-safra">Orçamento da safra</a>
+  <a class="sub" href="#app-campo">App de campo</a>
+  <a class="sub" href="#celular">Instalar no celular</a>
+  <a class="sub" href="#avisos">Avisos por e-mail</a>
+  <a class="sub" href="#pix">PIX das contas a receber</a>
   <p>Segurança</p>
-  <a href="#usuarios">15. Usuários</a>
-  <a href="#permissoes">16. Permissões de acesso</a>
-  <a href="#auditoria">17. Auditoria</a>
-  <a href="#licenca">18. Licença de uso</a>
+  <a href="#usuarios">19. Usuários</a>
+  <a href="#permissoes">20. Permissões de acesso</a>
+  <a href="#auditoria">21. Auditoria</a>
+  <a href="#licenca">22. Licença de uso</a>
   <p>Ajuda</p>
-  <a href="#rotina">19. Rotina sugerida</a>
-  <a href="#duvidas">20. Dúvidas frequentes</a>
+  <a href="#rotina">23. Rotina sugerida</a>
+  <a href="#duvidas">24. Dúvidas frequentes</a>
 </nav>
 
 <main id="inicio">
@@ -225,12 +257,29 @@
 <figure><img src="imagens/02-inicio.png" alt="Tela principal com o menu verde à esquerda, a barra superior e o Caixa rural" loading="lazy">
 <figcaption>Tela principal: menu à esquerda, barra superior e a área de trabalho.</figcaption></figure>
 <ul>
-  <li><strong>Menu lateral (verde):</strong> organizado em <em>Cadastros</em>, <em>Movimentação</em>, <em>Relatórios</em>, <em>Gerenciamento de arquivos</em> e <em>Segurança</em>. Clique em <span class="caminho">Cadastros</span> para abrir a lista de cadastros. Cada usuário vê só as opções que tem permissão de usar.</li>
+  <li><strong>Menu lateral (verde):</strong> o que serve a todos os módulos fica em <em>Geral</em>; o que é de um módulo fica no grupo dele, com as telas e os cadastros daquele módulo (veja a tabela abaixo). Clique no nome de um grupo para recolhê-lo ou mostrá-lo (o sistema lembra a escolha). No alto do menu, <strong>Buscar no menu</strong> encontra qualquer tela ou cadastro pelo nome, mesmo sem acento: digite parte do nome e clique no resultado (ou tecle <kbd>Enter</kbd> quando sobrar um só). Cada usuário vê só as opções que tem permissão de usar, e o grupo de um módulo não contratado na licença não aparece. O menu rola separado da tela: com muitos grupos abertos, role o menu sem perder o lugar na tela, e vice-versa.</li>
   <li><strong>Empresa:</strong> no alto do menu, a empresa em que você está trabalhando (clique para trocar).</li>
   <li><strong>Ajuda (?):</strong> o botão com o ponto de interrogação, na barra superior, abre a ajuda da tela em que você está: para que ela serve, os passos principais e dicas, com links para a parte deste manual e para o vídeo. A tecla <kbd>F1</kbd> faz o mesmo em qualquer tela; <kbd>Esc</kbd> fecha.</li>
-  <li><strong>Barra superior:</strong> mostra onde você está (por exemplo, <em>Movimentação / Caixa rural</em>), o indicador <em>Serviços prontos</em> (verde quando o sistema está funcionando), o botão de verificar a conexão de novo, o seu nome e nível, a troca de senha e a saída.</li>
+  <li><strong>Barra superior:</strong> mostra onde você está (por exemplo, <em>Livro Caixa / Caixa rural</em>), o indicador <em>Serviços prontos</em> (verde quando o sistema está funcionando), o botão de verificar a conexão de novo, o seu nome e nível, a troca de senha e a saída.</li>
   <li><strong>Área de trabalho:</strong> o conteúdo da opção escolhida.</li>
 </ul>
+<table>
+  <thead><tr><th>Grupo do menu</th><th>O que tem</th></tr></thead>
+  <tbody>
+    <tr><td>Início</td><td>Painel principal, Painéis gerenciais e o App de campo (módulo App de campo).</td></tr>
+    <tr><td>Geral</td><td><em>Cadastros gerais</em> (empresas, propriedades, clientes, fornecedores, funcionários, bancos, plano de contas, emitentes, detenções, tipos de documento fiscal, importação), <em>Importar planilha</em>, <em>Importar XML de NF-e</em>, <em>Relatórios</em> e <em>Avisos por e-mail</em>: servem a todos os módulos.</td></tr>
+    <tr><td>Escritório</td><td>Painel do escritório e prazos, checklist mensal e portal do produtor.</td></tr>
+    <tr><td>Livro Caixa</td><td>Caixa rural, lançamentos dos proprietários, zeramento, recálculo, LCDPR e os cadastros do livro caixa (imobilizado, grupos de imobilizado, prejuízos a compensar, tabela IRRF). Sem o Financeiro, a conciliação bancária também fica aqui.</td></tr>
+    <tr><td>Financeiro</td><td>Contas a pagar e a receber, conciliação bancária, financiamentos, fluxo de caixa e orçado x realizado.</td></tr>
+    <tr><td>Produção e custos</td><td>Resultado por atividade, <em>Lançar no livro caixa</em> (também com a Comercialização, para as entregas dos contratos), estoque de insumos, mão de obra e os cadastros de atividades e safras e de insumos.</td></tr>
+    <tr><td>Lavoura</td><td>Talhões e chuvas.</td></tr>
+    <tr><td>Pecuária</td><td>Movimento do gado, gado por proprietário, rebanho individual e os cadastros de tipos de animais, tipos de movimento e DIPAM.</td></tr>
+    <tr><td>Frota</td><td>Máquinas e equipamentos (uso, combustível, manutenções, revisões e documentos).</td></tr>
+    <tr><td>Comercialização</td><td>Contratos de venda e CPR (com fixações e entregas), orçamentos da safra e cotações.</td></tr>
+    <tr><td>Fiscal</td><td>Funrural e Senar e documentos do imóvel (ITR, CAR, CCIR...).</td></tr>
+    <tr><td>Segurança</td><td>Usuários, permissões de acesso, auditoria e licença de uso.</td></tr>
+  </tbody>
+</table>
 <figure><img src="imagens/03-menu.png" alt="Menu lateral com a lista de cadastros aberta" loading="lazy" style="max-width:300px">
 <figcaption>Menu lateral com os cadastros abertos.</figcaption></figure>
 <div class="nota"><strong>Avisos para o administrador</strong>Uma faixa amarela no topo das telas avisa o administrador quando a licença de uso está perto de vencer ou quando o backup do banco está atrasado. Nesses casos, fale com o responsável pelo servidor ou pelo sistema.</div>
@@ -285,7 +334,7 @@
 <!-- ======================================================= -->
 <h2 id="cadastros"><span class="num">4.</span>Cadastros</h2>
 <a class="ver-video" href="#video-cadastros">▶ Ver o vídeo desta parte</a>
-<p>Abra <span class="caminho">Cadastros</span> no menu e escolha o cadastro. Todos têm a mesma tela: a pesquisa no topo, a lista com as informações mais importantes e os botões de alterar e excluir em cada linha.</p>
+<p>Os cadastros usados por todos os módulos ficam em <span class="caminho">Geral › Cadastros gerais</span>; os de um módulo ficam no grupo dele (ex.: <em>DIPAM</em> e <em>Tipos de animais</em> em Pecuária, <em>Imobilizado</em> em Livro Caixa). Escolha o cadastro. Todos têm a mesma tela: a pesquisa no topo, a lista com as informações mais importantes e os botões de alterar e excluir em cada linha.</p>
 <figure><img src="imagens/10-clientes-lista.png" alt="Lista de clientes com apelido, nome, CPF, cidade, UF e ações" loading="lazy">
 <figcaption>Pesquisa de clientes.</figcaption></figure>
 <figure><img src="imagens/19-novo-cadastro.png" alt="Janela de inclusão de fornecedor" loading="lazy">
@@ -300,7 +349,7 @@
     <tr><td>Dados</td><td>Cadastro geral e tributário: nome, apelido, tipo de pessoa, endereço, contatos, CPF/CNPJ, RG, início da atividade, capital social, dependentes, conferência e funcionário responsável.</td></tr>
     <tr><td>Vínculos rurais</td><td>Em quais propriedades o cliente participa, com o <strong>percentual de participação</strong>, a inscrição de produtor, o tipo de detenção (proprietário, parceiro, arrendatário…) e a validade.</td></tr>
     <tr><td>Capital do cliente</td><td>Histórico do capital social; o valor mais recente atualiza o campo <em>Capital social</em> do cadastro.</td></tr>
-    <tr><td>Prejuízos a compensar</td><td>Apenas consulta. Os ajustes são feitos em <span class="caminho">Cadastros › Prejuízos a compensar</span>.</td></tr>
+    <tr><td>Prejuízos a compensar</td><td>Apenas consulta. Os ajustes são feitos em <span class="caminho">Livro Caixa › Prejuízos a compensar</span>.</td></tr>
   </tbody>
 </table>
 <figure><img src="imagens/11-cliente-dados.png" alt="Janela do cliente na aba Dados" loading="lazy">
@@ -326,13 +375,15 @@
   <li><strong>Despesa não dedutível</strong>, <strong>receita não operacional</strong>, <strong>conta de bens</strong> e <strong>aparece no livro caixa</strong> ajustam como a conta entra na apuração e nos relatórios.</li>
   <li>A aba <em>Vínculos de importação</em> liga a conta ao código ou descrição usados nas planilhas importadas.</li>
 </ul>
+<p><strong>Pesquisa.</strong> As contas aparecem em ordem de código, nível a nível (<code>4.2</code> antes de <code>4.10</code>). Acima da lista, filtre por <em>Estrutura</em> (sintética ou analítica), <em>Tipo da conta</em> (ativo, receita ou despesa), <em>Tipo de conta</em> (normal, adiantamento ou pagamento) e <em>Conta sintética superior</em>. Esta última mostra todas as contas abaixo da escolhida, em todos os níveis. Os filtros se somam à pesquisa por descrição ou código; <span class="botao claro">Limpar filtros</span> volta a mostrar tudo. A lista traz 50 contas por vez: use <span class="botao claro">Mostrar mais</span> para ver as próximas.</p>
+<div class="atencao"><strong>Estrutura do plano</strong>A conta superior de qualquer conta precisa ser <strong>sintética</strong>, e uma conta com outras abaixo dela é sintética. O sistema recusa ligar uma conta a uma analítica, a ela mesma ou a uma conta que está abaixo dela (o que faria um ciclo), e recusa transformar em analítica um grupo que tem contas abaixo.</div>
 <figure><img src="imagens/16-plano-contas.png" alt="Lista do plano de contas" loading="lazy">
 <figcaption>Plano de contas rural.</figcaption></figure>
 <figure><img src="imagens/17-conta-editar.png" alt="Janela de alteração de uma conta do plano" loading="lazy">
 <figcaption>Alteração de uma conta.</figcaption></figure>
 
 <h3 id="empresa">Empresa</h3>
-<p>Os dados de cada empresa do escritório, que saem no cabeçalho dos relatórios e no arquivo do LCDPR: razão social, CNPJ, endereço e os <strong>dados do contador</strong> (nome, CPF, CRC, e-mail e telefone). Aqui também ficam duas regras de segurança: o <strong>tempo de inatividade</strong> (em segundos) antes de encerrar a sessão e a <strong>validade da senha</strong> (em dias).</p>
+<p>Os dados de cada empresa do escritório, que saem no cabeçalho dos relatórios e no arquivo do LCDPR: razão social, CNPJ, endereço e os <strong>dados do contador</strong> (nome, CPF, CRC, e-mail e telefone). A <strong>chave PIX</strong> da empresa (CPF/CNPJ, e-mail, telefone ou chave aleatória, digitada como o banco forneceu) é usada para gerar o PIX das contas a receber. Aqui também ficam duas regras de segurança: o <strong>tempo de inatividade</strong> (em segundos) antes de encerrar a sessão e a <strong>validade da senha</strong> (em dias).</p>
 <figure><img src="imagens/18-empresa.png" alt="Janela do cadastro da empresa" loading="lazy">
 <figcaption>Cadastro da empresa.</figcaption></figure>
 <p>Para trabalhar com mais de uma empresa, inclua as outras aqui (somente administradores). Depois dê as permissões dos usuários em cada empresa (<a href="#permissoes">Permissões de acesso</a>). Uma empresa só pode ser excluída enquanto não tiver movimento.</p>
@@ -356,13 +407,15 @@
     <tr><td>Tipos de movimento fiscal</td><td>Tipos de documento fiscal informados nos lançamentos.</td></tr>
     <tr><td>DIPAM</td><td>Códigos DIPAM usados nas saídas de gado e no relatório de DIPAM.</td></tr>
     <tr><td>Imobilizado</td><td>Bens por propriedade e exercício: grupo, descrição, data e valor de aquisição, venda e o lançamento do caixa correspondente.</td></tr>
+    <tr><td>Documentos do imóvel</td><td>ITR, CAR, CCIR, CIB, licenças, outorgas e georreferenciamento de cada propriedade, com vencimento (veja <a href="#documentos-imovel">Documentos do imóvel</a>).</td></tr>
+    <tr><td>Contratos de venda e CPR, Orçamentos da safra, Cotações</td><td>Cadastros da Comercialização (veja <a href="#comercializacao">Contratos de venda, CPR e cotações</a> e <a href="#orcamento-safra">Orçamento da safra</a>).</td></tr>
   </tbody>
 </table>
 
 <!-- ======================================================= -->
 <h2 id="caixa"><span class="num">5.</span>Caixa rural</h2>
 <a class="ver-video" href="#video-caixa">▶ Ver o vídeo desta parte</a>
-<p><span class="caminho">Movimentação › Caixa rural</span>. Aqui são feitos os lançamentos de receitas, despesas e movimentos patrimoniais de cada propriedade. Cada lançamento é dividido automaticamente entre os proprietários, pelo percentual de participação de cada um.</p>
+<p><span class="caminho">Livro Caixa › Caixa rural</span>. Aqui são feitos os lançamentos de receitas, despesas e movimentos patrimoniais de cada propriedade. Cada lançamento é dividido automaticamente entre os proprietários, pelo percentual de participação de cada um.</p>
 <ol class="passos">
   <li>Em <strong>Propriedade</strong>, digite o nome ou o código e escolha na lista.</li>
   <li>Em <strong>Exercício</strong>, escolha o ano. Se o ano ainda não existe, digite-o e clique em <span class="botao claro">Abrir exercício</span>.</li>
@@ -406,14 +459,14 @@
 
 <!-- ======================================================= -->
 <h2 id="proprietarios"><span class="num">6.</span>Lançamentos dos proprietários</h2>
-<p><span class="caminho">Movimentação › Lançamentos dos proprietários</span>. Mostra a <strong>parcela de um proprietário</strong> em cada lançamento, de todas as propriedades em que ele participa, com os totais de receitas, despesas e saldo.</p>
+<p><span class="caminho">Livro Caixa › Lançamentos dos proprietários</span>. Mostra a <strong>parcela de um proprietário</strong> em cada lançamento, de todas as propriedades em que ele participa, com os totais de receitas, despesas e saldo.</p>
 <p>Escolha o proprietário. Se quiser, filtre por propriedade, exercício, período, documento, série ou valor da parcela. O botão <span class="botao claro">Limpar</span> tira os filtros e mantém o proprietário escolhido.</p>
 <figure><img src="imagens/24-lancamentos-proprietario.png" alt="Lançamentos do proprietário Carlos com a participação e a parcela" loading="lazy">
 <figcaption>Parcela do proprietário em cada lançamento.</figcaption></figure>
 
 <!-- ======================================================= -->
 <h2 id="zeramento"><span class="num">7.</span>Zeramento de receitas e despesas</h2>
-<p><span class="caminho">Movimentação › Zeramento de receitas e despesas</span>. No fim do exercício, lança o <strong>inverso do saldo</strong> de cada conta de receita e de despesa, para que o saldo de cada proprietário nessas contas fique zerado.</p>
+<p><span class="caminho">Livro Caixa › Zeramento de receitas e despesas</span>. No fim do exercício, lança o <strong>inverso do saldo</strong> de cada conta de receita e de despesa, para que o saldo de cada proprietário nessas contas fique zerado.</p>
 <ol class="passos">
   <li>Escolha a propriedade, o exercício e a data final.</li>
   <li>Confira na lista as contas com saldo e o valor que será lançado.</li>
@@ -425,7 +478,7 @@
 
 <!-- ======================================================= -->
 <h2 id="recalculo"><span class="num">8.</span>Recálculo de saldos</h2>
-<p><span class="caminho">Movimentação › Recálculo de saldos</span>. Refaz a divisão (rateio) dos lançamentos <strong>dos exercícios abertos</strong> a partir de uma data. Use quando a participação dos proprietários mudar ou entrar ou sair um sócio.</p>
+<p><span class="caminho">Livro Caixa › Recálculo de saldos</span>. Refaz a divisão (rateio) dos lançamentos <strong>dos exercícios abertos</strong> a partir de uma data. Use quando a participação dos proprietários mudar ou entrar ou sair um sócio.</p>
 <ul>
   <li><strong>Manter os atuais:</strong> usa os percentuais que estão hoje nos vínculos dos clientes.</li>
   <li><strong>Partes iguais entre os sócios ativos:</strong> divide igualmente entre os sócios ativos.</li>
@@ -437,7 +490,7 @@
 <!-- ======================================================= -->
 <h2 id="gado"><span class="num">9.</span>Movimento do gado</h2>
 <a class="ver-video" href="#video-gado">▶ Ver o vídeo desta parte</a>
-<p><span class="caminho">Movimentação › Movimento do gado</span>. Registra entradas, nascimentos, saídas, abates e perdas do rebanho de cada propriedade, por tipo de animal. Filtre por propriedade, animal, período, situação (entrada ou saída) ou documento.</p>
+<p><span class="caminho">Pecuária › Movimento do gado</span>. Registra entradas, nascimentos, saídas, abates e perdas do rebanho de cada propriedade, por tipo de animal. Filtre por propriedade, animal, período, situação (entrada ou saída) ou documento.</p>
 <figure><img src="imagens/27-gado.png" alt="Lista de movimentos do gado" loading="lazy">
 <figcaption>Movimentos do gado.</figcaption></figure>
 <p>No movimento, o quadro segue o modelo da ficha do rebanho: o <strong>saldo anterior</strong> vem do último movimento, e o sistema calcula a soma das entradas, das saídas e o <strong>saldo</strong>. Informe também o tipo de movimento, o valor, a nota e o emitente e, nas saídas, o código DIPAM. Em transferências, escolha a propriedade de destino.</p>
@@ -446,19 +499,20 @@
 
 <!-- ======================================================= -->
 <h2 id="gado-proprietario"><span class="num">10.</span>Gado por proprietário</h2>
-<p><span class="caminho">Movimentação › Gado por proprietário</span>. Movimento do rebanho de cada proprietário por espécie e período. Filtre por proprietário, espécie e exercício e use <span class="botao">Novo movimento</span> para incluir um período.</p>
+<p><span class="caminho">Pecuária › Gado por proprietário</span>. Movimento do rebanho de cada proprietário por espécie e período. Filtre por proprietário, espécie e exercício e use <span class="botao">Novo movimento</span> para incluir um período.</p>
 <figure><img src="imagens/29-gado-proprietario.png" alt="Gado por proprietário" loading="lazy">
 <figcaption>Gado por proprietário.</figcaption></figure>
 
 <!-- ======================================================= -->
 <h2 id="relatorios"><span class="num">11.</span>Relatórios</h2>
 <a class="ver-video" href="#video-relatorios">▶ Ver o vídeo desta parte</a>
-<p><span class="caminho">Relatórios</span>. Todos os relatórios ficam numa tela só, separados por grupo (Caixa, Cadastros, Rebanho e Análise).</p>
+<p><span class="caminho">Geral › Relatórios</span>. Todos os relatórios ficam numa tela só, separados por grupo (Livro Caixa, Análise, Financeiro, Produção e custos, Lavoura, Pecuária, Frota, Comercialização, Fiscal e Cadastros). Só aparecem os grupos dos módulos contratados.</p>
 <ol class="passos">
   <li>Clique no relatório na lista à esquerda.</li>
   <li>Preencha os filtros. Em muitos relatórios a <strong>Abrangência</strong> define se é de uma propriedade, de um proprietário ou de todas as propriedades.</li>
   <li>Clique em <span class="botao">Gerar relatório</span>. Ele aparece logo abaixo.</li>
   <li>Use <span class="botao claro">Imprimir / PDF</span> para imprimir ou salvar em PDF (no navegador, escolha a impressora <em>Salvar como PDF</em>) e <span class="botao claro">Exportar Excel</span> para abrir no Excel.</li>
+  <li><span class="botao claro">Baixar PDF</span> gera o PDF pelo sistema e <span class="botao claro">Enviar ao cliente</span> manda o relatório por e-mail ou WhatsApp (veja <a href="#envio-relatorios">Enviar relatórios ao cliente</a>).</li>
 </ol>
 <figure><img src="imagens/31-relatorio-filtros.png" alt="Relatório Livro caixa com os filtros de abrangência, propriedade, datas e conta" loading="lazy">
 <figcaption>Filtros do Livro caixa.</figcaption></figure>
@@ -484,8 +538,52 @@
     <tr><td>Demonstrativo do movimento do gado</td><td>Resumo por animal ou lista das entradas e saídas da propriedade.</td></tr>
     <tr><td>DRE</td><td>Demonstrativo de resultado: valores mês a mês por conta do plano (as sintéticas somam as analíticas), com receitas, despesas, saldo e gráfico mensal.</td></tr>
     <tr><td>Gráficos do livro caixa</td><td>Total por conta de receitas, despesas ou ativos no período, em barras ou pizza.</td></tr>
+    <tr><td>Comparativo de exercícios</td><td>Receitas, despesas e resultado mês a mês do exercício ao lado do anterior, com a variação.</td></tr>
+    <tr><td>Receitas e despesas por fornecedor/cliente</td><td>Total por participante do lançamento (CPF/CNPJ), com os dez maiores no gráfico.</td></tr>
+    <tr><td>Conferência para o LCDPR</td><td>Lançamentos que precisam de ajuste antes de gerar o arquivo (sem documento, sem participante, banco sem conta, valor negativo) — IN RFB 1.848/2018.</td></tr>
+    <tr><td colspan="2"><strong>Financeiro</strong></td></tr>
+    <tr><td>Contas a pagar e a receber</td><td>Títulos em aberto ou do período por vencimento, com juros, descontos e saldo.</td></tr>
+    <tr><td>Análise de vencimentos (aging)</td><td>Saldo em aberto por faixa: vencidos há mais de 90, 61–90, 31–60 e até 30 dias; a vencer em 30, 60, 90 e mais de 90 dias.</td></tr>
+    <tr><td>Pagamentos e recebimentos realizados</td><td>Baixas do período com juros, descontos e pontualidade (pagos em dia ou com atraso).</td></tr>
+    <tr><td>Fluxo de caixa projetado</td><td>Entradas e saídas previstas mês a mês (títulos e parcelas de financiamento) e o saldo acumulado.</td></tr>
+    <tr><td>Orçado x realizado</td><td>Orçamento por conta comparado com o caixa, com a diferença e o percentual de execução.</td></tr>
+    <tr><td>Cronograma dos financiamentos</td><td>Parcelas de cada contrato com amortização, juros, situação e saldo devedor.</td></tr>
+    <tr><td colspan="2"><strong>Produção e custos / Lavoura</strong></td></tr>
+    <tr><td>Resultado por atividade</td><td>Receitas, custos por origem (insumos, máquinas, mão de obra, despesas apropriadas), margem, custo por hectare e por unidade.</td></tr>
+    <tr><td>Custo por talhão e por hectare</td><td>Custo direto de cada talhão e o rateio por área dos custos gerais da safra, com produtividade e custo por saca.</td></tr>
+    <tr><td>Aplicações de insumos / Posição do estoque / Ficha de estoque (kardex)</td><td>Consumo por atividade ou insumo; saldo e custo médio na data, com os itens abaixo do mínimo; entradas e saídas de um insumo com saldo a cada movimento.</td></tr>
+    <tr><td>Mão de obra apontada</td><td>Horas, diárias e valor por funcionário ou por atividade.</td></tr>
+    <tr><td>Caderno de campo</td><td>Histórico de cada talhão: operações, aplicações com dose por hectare e serviços de máquinas, para rastreabilidade e certificação (guarde o receituário agronômico — Lei 14.785/2023).</td></tr>
+    <tr><td>Produtividade por talhão / Pluviometria</td><td>Área, ciclo, produção e produtividade comparada com a média da safra; chuva mês a mês do ano e do anterior.</td></tr>
+    <tr><td colspan="2"><strong>Pecuária (rebanho individual)</strong></td></tr>
+    <tr><td>Inventário do rebanho</td><td>Animais na data por categoria, sexo e faixa etária (até 12, 13–24, 25–36 e mais de 36 meses).</td></tr>
+    <tr><td>Movimentação e índices zootécnicos</td><td>Nascimentos, compras, vendas, abates, mortes e transferências mês a mês, com as taxas de natalidade, mortalidade e desfrute.</td></tr>
+    <tr><td>Desempenho nas pesagens (GMD)</td><td>Peso inicial e final, ganho e ganho médio diário de cada animal, com a média de cada lote.</td></tr>
+    <tr><td>Manejo sanitário / GTAs emitidas</td><td>Aplicações realizadas ou a agenda das próximas (com as atrasadas); guias de trânsito por finalidade.</td></tr>
+    <tr><td colspan="2"><strong>Frota</strong></td></tr>
+    <tr><td>Custo da frota</td><td>Por máquina: uso, litros, consumo, combustível, manutenção preventiva e corretiva, dias parada, depreciação, custo total e custo por hora/km e por hectare.</td></tr>
+    <tr><td>Abastecimentos e consumo</td><td>Abastecimentos com posto ou tanque próprio, nota fiscal, preço do litro e o consumo entre dois tanques cheios.</td></tr>
+    <tr><td>Manutenções</td><td>Preventivas e corretivas por máquina, com sistema (motor, hidráulico, pneus...), oficina, nota, dias parada e valor.</td></tr>
+    <tr><td>Uso das máquinas</td><td>Horas ou km por máquina, atividade ou operador, com área trabalhada e o custo levado às atividades.</td></tr>
+    <tr><td>Revisões e documentos da frota</td><td>Próxima revisão (por horas/km e por data), licenciamento e seguro, com o que está vencido ou a vencer.</td></tr>
+    <tr><td colspan="2"><strong>Comercialização</strong></td></tr>
+    <tr><td>Posição dos contratos</td><td>Por contrato: quantidade fixada e a fixar, preço médio, entregue, saldo a entregar, valor estimado pela última cotação e os atrasados.</td></tr>
+    <tr><td>Orçamento da safra e ponto de equilíbrio</td><td>Custo previsto x realizado por categoria, ponto de equilíbrio (produtividade e preço), quanto da produção já foi vendido e simulação de preço.</td></tr>
+    <tr><td>Cotações</td><td>Evolução do preço de cada produto no período.</td></tr>
+    <tr><td colspan="2"><strong>Fiscal</strong></td></tr>
+    <tr><td>Funrural e Senar</td><td>Apuração mensal (base retida, base a recolher, contribuição, RAT, Senar e vencimento da guia) ou detalhada por receita.</td></tr>
+    <tr><td>Documentos do imóvel</td><td>Vencidos, a vencer em até 60 dias, pendentes e em dia, por propriedade.</td></tr>
   </tbody>
 </table>
+<div class="nota"><strong>Gráficos e Excel</strong>Os relatórios gerenciais trazem gráficos na tela e no PDF. No Excel, a aba <em>Dados dos gráficos</em> tem os números de cada gráfico para você montar os seus.</div>
+
+<h3 id="paineis">Painéis gerenciais</h3>
+<p><span class="caminho">Início › Painéis gerenciais</span>. Um painel por módulo contratado (Financeiro, Livro caixa, Produção e custos, Lavoura, Pecuária, Frota, Comercialização e Fiscal), com os principais números e gráficos do ano. Escolha o ano e, se quiser, uma propriedade.</p>
+<ul>
+  <li>Cada quadro é montado pelo próprio relatório: os números do painel são os mesmos do relatório.</li>
+  <li>Clique em <span class="botao claro">Abrir relatório</span> para ver o detalhe com os mesmos filtros, imprimir, exportar ou enviar ao cliente.</li>
+  <li>Passe o mouse sobre as barras e linhas para ver os valores.</li>
+</ul>
 <figure><img src="imagens/35-apuracao.png" alt="Apuração de resultados do proprietário com o resultado e o imposto estimado" loading="lazy">
 <figcaption>Apuração de resultados de um proprietário.</figcaption></figure>
 <figure><img src="imagens/33-dre.png" alt="DRE com gráfico de receitas e despesas por mês" loading="lazy">
@@ -495,7 +593,7 @@
 
 <!-- ======================================================= -->
 <h2 id="planilha"><span class="num">12.</span>Importar planilha</h2>
-<p><span class="caminho">Gerenciamento de arquivos › Importar planilha</span>. Lança de uma vez os movimentos de uma planilha (extrato, controle do produtor etc.).</p>
+<p><span class="caminho">Geral › Importar planilha</span>. Lança de uma vez os movimentos de uma planilha (extrato, controle do produtor etc.).</p>
 <ol class="passos">
   <li>Escolha a propriedade, o <strong>layout de importação</strong> (cadastrado em <em>Tipos de importação</em>) e o arquivo (.xlsx, .xls ou .csv).</li>
   <li>Clique em <span class="botao">Analisar planilha</span>. O sistema mostra as linhas para conferência.</li>
@@ -507,7 +605,7 @@
 
 <!-- ======================================================= -->
 <h2 id="nfe"><span class="num">13.</span>Importar XML de NF-e</h2>
-<p><span class="caminho">Gerenciamento de arquivos › Importar XML de NF-e</span>. Gera os lançamentos a partir dos arquivos XML das notas fiscais eletrônicas.</p>
+<p><span class="caminho">Geral › Importar XML de NF-e</span>. Gera os lançamentos a partir dos arquivos XML das notas fiscais eletrônicas.</p>
 <ul>
   <li>Escolha um ou vários XML. A propriedade é identificada pelo destinatário da nota.</li>
   <li>Escolha se gera <strong>um lançamento por duplicata</strong> (na data de vencimento) ou <strong>um na emissão</strong>.</li>
@@ -519,7 +617,7 @@
 
 <!-- ======================================================= -->
 <h2 id="lcdpr"><span class="num">14.</span>Gerar arquivo do LCDPR</h2>
-<p><span class="caminho">Gerenciamento de arquivos › Gerar arquivo do LCDPR</span>. Gera o arquivo do <strong>Livro Caixa Digital do Produtor Rural</strong> para o programa da Receita Federal, com os lançamentos na parcela do proprietário.</p>
+<p><span class="caminho">Livro Caixa › Gerar arquivo do LCDPR</span>. Gera o arquivo do <strong>Livro Caixa Digital do Produtor Rural</strong> para o programa da Receita Federal, com os lançamentos na parcela do proprietário.</p>
 <ol class="passos">
   <li>Escolha o proprietário e o período (normalmente o ano inteiro).</li>
   <li>Informe o início do período, a situação especial (se houver) e a forma de apuração (livro caixa ou lucro presumido).</li>
@@ -531,7 +629,232 @@
 <div class="nota"><strong>Antes de gerar</strong>Confira os dados do contador no cadastro da empresa, o CPF e a inscrição do produtor no cliente, o fornecedor e o banco dos lançamentos. São informações exigidas no arquivo.</div>
 
 <!-- ======================================================= -->
-<h2 id="usuarios"><span class="num">15.</span>Usuários</h2>
+<h2 id="financeiro"><span class="num">15.</span>Financeiro</h2>
+<p>Módulo <em>Financeiro</em> da licença: contas a pagar e a receber, conciliação bancária, financiamentos, fluxo de caixa e orçamento. Com ele, o livro caixa segue o <strong>regime de caixa</strong> pelo caminho natural: o título registra a dívida ou o crédito, e só o <strong>pagamento ou recebimento</strong> (a baixa) grava o lançamento no <a href="#caixa">Caixa rural</a>, com o rateio entre os proprietários.</p>
+<div class="atencao"><strong>Com o Financeiro, o Caixa rural é só consulta</strong>Os lançamentos nascem das baixas dos títulos (e da importação de NF-e, que gera um título por duplicata). Para corrigir um lançamento, estorne a baixa e refaça.</div>
+
+<h3 id="titulos">Contas a pagar e a receber</h3>
+<p><span class="caminho">Financeiro › Contas a pagar e a receber</span>. No alto, os alertas de <em>vencidos</em>, <em>vence hoje</em> e <em>próximos 7 dias</em>, para pagar e para receber: clique num deles para filtrar a lista.</p>
+<ol class="passos">
+  <li>Clique em <span class="botao">Novo título</span>, escolha <em>A pagar</em> ou <em>A receber</em>, a propriedade, a conta do plano, o fornecedor ou cliente, o vencimento e o valor. Para parcelar, informe o número de parcelas e o intervalo em meses (a diferença de centavos fica na primeira).</li>
+  <li>Para pagar ou receber, clique no título e, em <em>Registrar baixa</em>, informe a data, o valor pago, juros, desconto e o banco. O título abate <em>pago − juros + desconto</em>; a baixa parcial deixa o saldo em aberto.</li>
+  <li>Para desfazer, clique em <span class="botao claro">Estornar</span> na baixa: o lançamento sai do Caixa e o saldo volta ao título.</li>
+  <li>Anexe boletos, notas e comprovantes ao título (<em>Comprovantes</em>).</li>
+</ol>
+<ul>
+  <li>A baixa precisa do exercício do ano da data <strong>aberto</strong> na propriedade.</li>
+  <li>Título com baixa não muda de tipo, propriedade nem conta e não é excluído: estorne as baixas antes.</li>
+  <li><strong>PIX:</strong> na conta a receber em aberto, <span class="botao claro">Gerar PIX (copia e cola)</span> monta o código com a chave PIX da empresa e o saldo do título (veja <a href="#pix">PIX das contas a receber</a>).</li>
+</ul>
+<figure><img src="imagens/70-titulos.png" alt="Contas a pagar e a receber com os alertas de vencimento e a lista de títulos" loading="lazy">
+<figcaption>Contas a pagar e a receber: alertas no alto e os títulos em aberto por vencimento.</figcaption></figure>
+
+<h3 id="conciliacao">Conciliação bancária</h3>
+<p><span class="caminho">Financeiro › Conciliação bancária</span> (sem o Financeiro, fica em <em>Livro Caixa</em>). Confere o extrato do banco com os lançamentos do sistema.</p>
+<ol class="passos">
+  <li>Baixe o extrato no formato <strong>OFX</strong> no internet banking.</li>
+  <li>Escolha o banco e o período e clique em <span class="botao">Importar OFX</span>. Os movimentos com o mesmo valor, no sentido certo (crédito com receita, débito com despesa) e até 3 dias de diferença são conciliados sozinhos.</li>
+  <li>Num movimento pendente, clique em <span class="botao claro">Conciliar</span> para escolher o lançamento, ou em <span class="botao claro">Ignorar</span> para o que não vai ao livro caixa (aplicação, transferência entre contas).</li>
+  <li>A lista <em>No sistema e não no banco</em> mostra os lançamentos daquele banco no período que não apareceram no extrato.</li>
+</ol>
+<p>Reimportar o mesmo extrato não duplica os movimentos. Para casar sozinho, informe o banco no lançamento (ou na baixa do título).</p>
+
+<h3 id="financiamentos">Financiamentos rurais</h3>
+<p><span class="caminho">Financeiro › Financiamentos rurais</span>. Contratos de custeio, investimento, comercialização e Pronaf.</p>
+<ol class="passos">
+  <li>Clique em <span class="botao">Novo financiamento</span> e informe o contrato, a linha, o valor, a taxa ao ano, o sistema (<strong>SAC</strong>, amortização constante, ou <strong>PRICE</strong>, parcela igual), o número de parcelas e o primeiro vencimento.</li>
+  <li>Confira as parcelas calculadas (amortização e juros) e ajuste a que vier diferente no boleto do banco. Os juros da primeira parcela contam desde a contratação (cobrem a carência).</li>
+  <li>Em <span class="botao claro">Gerar títulos</span> (até a data escolhida), as parcelas viram títulos a pagar; o pagamento é a baixa do título.</li>
+</ol>
+<p>Parcela que já tem título só muda pelo título. As parcelas ainda sem título entram no fluxo de caixa projetado.</p>
+
+<h3 id="fluxo-caixa">Fluxo de caixa projetado</h3>
+<p><span class="caminho">Financeiro › Fluxo de caixa projetado</span>. Entradas e saídas previstas mês a mês pelos títulos em aberto e pelas parcelas de financiamento sem título. Informe o <strong>saldo disponível hoje</strong> (bancos e caixa) para ver o saldo acumulado; escolha quantos meses projetar e, se quiser, uma propriedade. O que já venceu e não foi pago aparece em atraso e entra no saldo de partida; meses com saldo negativo ficam em destaque.</p>
+<figure><img src="imagens/71-fluxo-caixa.png" alt="Fluxo de caixa projetado mês a mês" loading="lazy">
+<figcaption>Fluxo de caixa projetado: a receber, a pagar e o saldo acumulado de cada mês.</figcaption></figure>
+
+<h3 id="orcamento">Orçado x realizado</h3>
+<p><span class="caminho">Financeiro › Orçado x realizado</span>. Orçamento anual por propriedade e conta, comparado com o realizado no Caixa rural (sem os lançamentos de zeramento).</p>
+<ol class="passos">
+  <li>Escolha o ano e a propriedade. Para começar rápido, use <span class="botao claro">Montar a partir de...</span>: o realizado (ou o orçado) de outro ano, com reajuste em percentual.</li>
+  <li>Clique numa conta para informar o orçado mês a mês, ou o total do ano dividido em 12.</li>
+  <li>Acompanhe a diferença e o percentual realizado; a coluna <em>até o mês</em> compara o mesmo período.</li>
+</ol>
+<p>Sem propriedade, a tela soma todas (só consulta). Para o orçamento de custo por hectare de uma safra, veja <a href="#orcamento-safra">Orçamento da safra</a>.</p>
+
+<!-- ======================================================= -->
+<h2 id="escritorio"><span class="num">16.</span>Escritório com vários clientes</h2>
+<p>Recursos para o escritório que cuida do livro caixa de muitos produtores. <strong>Clientes do escritório</strong> são os produtores ativos com alguma propriedade vinculada na empresa em que você entrou. O <em>responsável</em> de cada cliente vem do cadastro do cliente.</p>
+
+<h3 id="painel-escritorio">Painel do escritório e prazos fiscais</h3>
+<p><span class="caminho">Escritório › Painel do escritório</span>. Mostra todos os clientes de uma vez: as etapas do checklist do mês anterior, os prazos fiscais vencidos e a vencer, os títulos vencidos, o último lançamento, o último envio de relatório e quem tem acesso ao portal. Filtre por <strong>Responsável</strong> para ver só a sua carteira.</p>
+<ol class="passos">
+  <li>Os cartões de prazo mostram o vencimento e quantos clientes ainda estão pendentes. Clique no cartão.</li>
+  <li>Na lista de clientes, marque <span class="botao claro">Concluído</span> ou <span class="botao claro">Não se aplica</span> em cada um, ou use <span class="botao claro">Concluir todos os pendentes</span>.</li>
+  <li>Em <span class="botao claro">Prazos fiscais</span>, inclua, altere ou desative os prazos do escritório: anuais (com mês) ou mensais (sem mês), com quantos dias antes eles aparecem no painel.</li>
+</ol>
+<div class="atencao"><strong>Datas dos prazos</strong>O sistema já vem com a declaração do IRPF/LCDPR (31 de maio), o ITR (30 de setembro) e a contribuição sobre a comercialização (dia 20 de cada mês). Dia além do fim do mês vale o último dia; no sábado ou domingo, o vencimento é antecipado para a sexta-feira. Feriados não são considerados: confira a cada ano as datas fixadas pela Receita Federal e ajuste o cadastro.</div>
+
+<h3 id="checklist">Checklist mensal</h3>
+<p><span class="caminho">Escritório › Checklist mensal</span>. Para cada cliente e mês (a competência), marque o que já foi <strong>importado</strong>, <strong>conferido</strong> e <strong>fechado</strong>. O sistema guarda quem marcou e quando, e mostra quantos lançamentos o cliente tem no mês e quantos vieram de importação.</p>
+<ul>
+  <li>Só dá para marcar <em>Fechado</em> depois de importado e conferido. Para reabrir um mês fechado, desmarque <em>Fechado</em> primeiro.</li>
+  <li>Use a observação da linha para anotar o que falta (por exemplo, "aguardando extrato do banco"). Ela é gravada ao sair do campo.</li>
+  <li>A situação <em>Não fechados</em> mostra só o que ainda está pendente.</li>
+</ul>
+
+<h3 id="envio-relatorios">Enviar relatórios ao cliente</h3>
+<p>Na tela de <a href="#relatorios">Relatórios</a>, gere o relatório e clique em <span class="botao claro">Enviar ao cliente</span>. Com um proprietário nos filtros, o e-mail e o celular do cadastro dele já vêm preenchidos.</p>
+<ul>
+  <li><strong>E-mail:</strong> o sistema gera o PDF com os filtros da tela e envia pelo servidor de e-mail do escritório (configurado na instalação). A resposta do cliente vai para o e-mail do contador ou da empresa.</li>
+  <li><strong>WhatsApp:</strong> o sistema baixa o PDF e abre a conversa com a mensagem pronta. Anexe o arquivo baixado na conversa e envie.</li>
+  <li><span class="botao claro">Baixar PDF</span> gera o mesmo arquivo, para guardar ou enviar por outro meio.</li>
+</ul>
+<p>Os envios ficam registrados: o último envio aparece no painel do escritório e no checklist.</p>
+
+<h3 id="portal-produtor">Portal do produtor</h3>
+<p><span class="caminho">Escritório › Portal do produtor</span>. Dá ao produtor um acesso <strong>só de leitura</strong>, no mesmo endereço do sistema, para ver a participação dele: o resultado do ano, as propriedades, o mês a mês e os relatórios dele (livro caixa, saldo anual, saldo do proprietário, apuração de resultados, posição dos financiamentos e estoque do gado), em tela ou em PDF.</p>
+<ol class="passos">
+  <li>Escolha o cliente, confira o login sugerido e clique em <span class="botao">Criar acesso</span>.</li>
+  <li>Passe o login ao produtor. No primeiro acesso, ele entra com a <strong>senha em branco</strong> e cadastra a dele.</li>
+  <li>Para tirar o acesso, desmarque <em>Ativo</em> (a sessão aberta é encerrada na hora). Se ele esquecer a senha, use o botão da chave: a senha é apagada e ele cadastra outra ao entrar.</li>
+</ol>
+<div class="nota"><strong>O que o produtor não vê</strong>Menus, cadastros, lançamentos de outros proprietários e outros clientes. Os relatórios do portal sempre saem por proprietário, com ele mesmo.</div>
+
+<!-- ======================================================= -->
+<h2 id="operacao"><span class="num">17.</span>Rotinas operacionais</h2>
+<p>Controles do dia a dia da fazenda que alimentam o <strong>centro de custo por atividade</strong>: com eles o produtor descobre se a soja ou o gado deu lucro, e não só o resultado fiscal do ano. Ficam nos grupos <em>Produção e custos</em>, <em>Lavoura</em>, <em>Pecuária</em> e <em>Frota</em> do menu e dependem dos módulos <em>Produtos</em> (safras, insumos, rebanho, chuvas) e <em>Frota</em> (máquinas) da licença. Todo registro com valor (compra de insumo, combustível, manutenção, mão de obra, compra e venda de animais) <strong>termina no livro caixa</strong>, pela tela <a href="#livro-caixa-operacoes">Lançar no livro caixa</a>.</p>
+
+<h3 id="atividades">Atividades, safras e talhões</h3>
+<p><span class="caminho">Produção e custos › Atividades e safras</span>. Cada atividade é um centro de custo: <em>Agrícola</em> (uma safra, ex.: "Soja 2026/27"), <em>Pecuária</em> (ex.: "Gado de corte") ou <em>Outra</em>. Informe a unidade da produção (saca, arroba, quilo...).</p>
+<ol class="passos">
+  <li>Cadastre os talhões em <span class="caminho">Lavoura › Talhões</span>, com a propriedade e a área em hectares.</li>
+  <li>Na safra, aba <strong>Talhões da safra</strong>, informe cada talhão plantado: área plantada, variedade, plantio, colheita e produção. A área plantada não pode passar da área do talhão.</li>
+  <li>Na aba <strong>Operações de campo</strong>, registre o preparo, o plantio, as adubações, pulverizações e a colheita (diário de campo).</li>
+</ol>
+
+<h3 id="resultado-atividades">Resultado por atividade</h3>
+<p><span class="caminho">Produção e custos › Resultado por atividade</span>. Soma para cada atividade, no período escolhido:</p>
+<ul>
+  <li><strong>Receitas e despesas do caixa</strong> apropriadas a ela (na aba <em>Apropriar lançamentos do caixa</em>: marque os lançamentos e escolha a atividade, ou use <span class="botao claro">Dividir</span> para repartir em percentuais, ex.: 60% soja e 40% milho);</li>
+  <li><strong>Insumos aplicados</strong> (custo médio do estoque);</li>
+  <li><strong>Máquinas</strong>: horas apontadas × custo por hora da máquina no período;</li>
+  <li><strong>Mão de obra</strong> apontada na atividade.</li>
+</ul>
+<p>Na safra aparecem também a área, a produtividade (produção ÷ área colhida), o custo por hectare e o custo por saca. Clique numa atividade para ver de onde vem cada valor, com a chuva no ciclo de cada talhão. O cartão <em>Sem atividade no período</em> mostra quanto do caixa ainda não foi apropriado.</p>
+<p>O quadro <em>Conciliação com o livro caixa</em> mostra quanto do caixa pagou custos da operação e quantos registros da operação ainda estão <strong>fora do livro caixa</strong> (com o link para lançá-los).</p>
+<div class="nota"><strong>Sem dupla contagem</strong>A compra de insumo, o combustível, a manutenção e a mão de obra chegam à atividade pela aplicação, pelas horas de máquina e pelos apontamentos. Os pagamentos desses custos, lançados ou vinculados pela tela <a href="#livro-caixa-operacoes">Lançar no livro caixa</a> (ou a NF-e de insumo já registrada no estoque), não aparecem para apropriar e o sistema recusa apropriá-los.</div>
+
+<h3 id="livro-caixa-operacoes">Lançar no livro caixa</h3>
+<p><span class="caminho">Produção e custos › Lançar no livro caixa</span>. Todo processo da operação que envolve dinheiro termina no livro caixa, que é o registro oficial (LCDPR, apuração do imposto de renda). A tela lista os registros com valor que ainda estão fora do caixa: compras de insumos, combustível, manutenção de máquinas, mão de obra e compra e venda de animais.</p>
+<ol class="passos">
+  <li>Marque os registros de uma mesma origem (ex.: as diárias da semana de um funcionário, ou as entradas de uma nota). O total aparece ao lado dos botões.</li>
+  <li><span class="botao">Lançar no caixa</span>: informe a conta do plano (despesa; receita na venda), a <strong>data do pagamento</strong> (o livro caixa segue o regime de caixa), o banco, o fornecedor e o documento (tipo do LCDPR, nota fiscal). O histórico é montado com os registros, se você não escrever outro. O lançamento é rateado entre os sócios como qualquer lançamento do caixa.</li>
+  <li>Com o <strong>Financeiro</strong> contratado, o caixa é só de consulta: o botão vira <span class="botao">Gerar conta a pagar</span> (ou <em>a receber</em>, na venda), com o vencimento. A baixa do título no Financeiro grava o lançamento no caixa.</li>
+  <li>Se o pagamento já está no caixa ou no Financeiro (ex.: NF-e importada, posto pago no caixa), use <span class="botao claro">Vincular a lançamento existente</span>: aparecem os lançamentos e títulos da mesma propriedade e do mesmo tipo, até 60 dias da data; o de mesmo valor já vem marcado.</li>
+</ol>
+<ul>
+  <li>A entrada de insumo pela NF-e cuja chave já foi importada no caixa ou no Financeiro aparece como lançada, sem precisar vincular.</li>
+  <li>Compra e venda de animais vão para a atividade do animal (100%), ou para a atividade escolhida.</li>
+  <li>Enquanto o registro estiver no livro caixa, o valor e a data dele não mudam, e o lançamento ou título gerado não muda de valor. Para corrigir, filtre <em>Já no livro caixa</em> e use <span class="botao claro">Desfazer</span>: o vínculo é desligado, ou o lançamento gerado é excluído do caixa (exercício aberto), ou o título gerado é excluído (sem baixa). Excluir o lançamento no Caixa ou o título no Financeiro também devolve o registro para a lista.</li>
+</ul>
+<figure><img src="imagens/74-lancar-livro-caixa.png" alt="Lançar no livro caixa com uma entrega de contrato fora do caixa" loading="lazy">
+<figcaption>Lançar no livro caixa: a entrega do contrato aparece como venda da produção fora do caixa.</figcaption></figure>
+<div class="atencao"><strong>Permissões</strong>Gerar o lançamento exige incluir no Caixa rural (ou em Contas a pagar e a receber, com o Financeiro); vincular e desfazer o vínculo, a aplicação <em>Lançar operações no livro caixa</em>.</div>
+
+<h3 id="estoque-insumos">Estoque de insumos</h3>
+<p><span class="caminho">Produção e custos › Estoque de insumos</span>. Saldo de cada insumo (cadastrado em <span class="caminho">Produção e custos › Insumos</span>) por propriedade, pelo custo médio.</p>
+<ol class="passos">
+  <li><strong>Entrada pelo XML da NF-e</strong>: envie as notas de compra, associe cada item ao insumo e informe o fator de conversão (saco de 50 kg = 50). Marcando <em>Lembrar</em>, o produto daquele fornecedor fica associado e as próximas notas já vêm prontas. Item já lançado é ignorado.</li>
+  <li><span class="botao">Entrada</span> manual, <span class="botao claro">Aplicação</span> (safra e talhão: o custo vai para a atividade) e <span class="botao claro">Baixa</span> (perda, consumo, ajuste).</li>
+  <li>As saídas são valorizadas pelo custo médio da propriedade na data. O sistema não deixa o estoque ficar negativo em nenhum dia, nem ao excluir uma entrada.</li>
+</ol>
+
+<h3 id="rebanho">Rebanho individual</h3>
+<p><span class="caminho">Pecuária › Rebanho individual</span>. Controle de cada animal pelo brinco, além da quantidade do <a href="#gado">Movimento do gado</a> (que continua sendo o da declaração).</p>
+<ul>
+  <li><strong>Animais</strong>: brinco, categoria, sexo, raça, nascimento, mãe, origem (nascido ou comprado), atividade e a saída (venda, abate, morte, transferência, com data, peso e valor). O brinco pode ser reaproveitado depois que o animal sai.</li>
+  <li><strong>Pesagem</strong>: no painel, pese vários animais de uma vez. O sistema calcula o GMD (ganho médio diário) entre as duas últimas pesagens e desde a entrada.</li>
+  <li><strong>Sanidade</strong>: marque os animais e use <span class="botao claro">Vacinar/medicar marcados</span>, com a data do reforço. Reforços atrasados ou dos próximos 30 dias aparecem no alto do painel.</li>
+  <li><strong>GTA</strong>: guias de trânsito emitidas, com os brincos que acompanham cada guia.</li>
+</ul>
+
+<h3 id="maquinas">Máquinas e equipamentos</h3>
+<p><span class="caminho">Frota › Máquinas e equipamentos</span>. Cadastre a máquina com:</p>
+<ul>
+  <li><strong>Medidor</strong>: horímetro (tratores, colheitadeiras) ou odômetro (caminhões, veículos), o valor inicial, o combustível e a capacidade do tanque.</li>
+  <li><strong>Revisão</strong>: a cada tantas horas/km e/ou a cada tantos dias — vale o que vencer primeiro.</li>
+  <li><strong>Aquisição</strong>: data, valor, valor residual e vida útil (em horas ou km) para calcular a depreciação por uso.</li>
+  <li><strong>Documentos</strong>: Renavam, vencimento do licenciamento (CRLV), seguradora, apólice e vencimento do seguro.</li>
+</ul>
+<p>Na máquina, registre:</p>
+<ul>
+  <li><strong>Uso</strong>: horímetro/odômetro inicial e final, atividade, talhão, operador e a área trabalhada (ha). O uso leva o custo para a atividade.</li>
+  <li><strong>Combustível</strong>: no <em>posto</em>, informe litros, valor, posto (fornecedor) e nota; no <em>tanque próprio</em>, escolha o combustível do estoque — o valor é o custo médio e o estoque baixa sozinho (a despesa entra no livro caixa na compra do combustível, não no abastecimento). Marque <em>tanque cheio</em> para o sistema calcular o consumo entre dois enchimentos.</li>
+  <li><strong>Manutenções</strong>: preventiva (revisão: reinicia a contagem) ou corretiva, com o sistema (motor, hidráulico, pneus...), a oficina, a nota e a data de liberação (dias parada).</li>
+</ul>
+<p>Em <em>Custos, consumo e alertas</em>: uso, consumo (L/h ou km/L), preço do litro, combustível, manutenção, dias parada, depreciação, custo total e custo por hora/km de cada máquina, com os gráficos do mês a mês e a lista de revisões, licenciamentos e seguros vencidos ou a vencer.</p>
+<div class="nota"><strong>Depreciação</strong>É custo econômico para comparar máquinas e decidir troca ou terceirização: aparece na Frota e nos seus relatórios, mas não entra no livro caixa nem no resultado das atividades.</div>
+
+<h3 id="mao-obra">Mão de obra</h3>
+<p><span class="caminho">Produção e custos › Mão de obra</span>. Apontamento por funcionário: <strong>ponto simples</strong> (entrada e saída, HH:MM — as horas são calculadas), horas ou <strong>diárias</strong> (1 ou 0,5), com o valor e a atividade que recebe o custo. O resumo mostra o total por funcionário e por atividade.</p>
+
+<h3 id="chuvas">Chuvas</h3>
+<p><span class="caminho">Lavoura › Chuvas</span>. Registre a leitura do pluviômetro por propriedade e dia. O resumo do ano mostra os milímetros mês a mês e, para cada talhão plantado, a chuva acumulada do plantio à colheita ao lado da produtividade.</p>
+
+<!-- ======================================================= -->
+<h2 id="fiscal-comercial"><span class="num">18.</span>Fiscal, comercialização e campo</h2>
+<p>Módulos contratados à parte na licença: <em>Fiscal</em>, <em>Comercialização</em> e <em>App de campo</em>. Nenhum deles altera o livro caixa por conta própria: o Fiscal só lê o caixa, e as vendas da Comercialização entram no caixa pela tela <a href="#livro-caixa-operacoes">Lançar no livro caixa</a>, como as demais operações.</p>
+
+<h3 id="funrural">Funrural e Senar</h3>
+<p><span class="caminho">Fiscal › Funrural e Senar</span>. Apuração mensal da contribuição sobre a receita bruta da produção (Lei 8.212/91, art. 25), lida das receitas do livro caixa (ficam fora as contas de receita não operacional e de adiantamento). Venda a comprador com <strong>CNPJ</strong> conta como <strong>retida</strong> (o comprador desconta e recolhe — art. 30, III e IV); com <strong>CPF</strong> ou sem comprador, o produtor <strong>recolhe</strong> pela guia, que vence no dia 20 do mês seguinte (antecipa no fim de semana). Em <em>Receitas do ano</em> o tratamento de cada receita pode ser corrigido (retido, a recolher ou fora da base) sem mudar o lançamento. Em <em>Opção e alíquotas do produtor</em> informe a opção do ano: <strong>receita bruta</strong> (padrão do produtor pessoa física: 1,2% + RAT 0,1% + Senar 0,2%) ou <strong>folha</strong> (Lei 13.606/18: sobre a receita fica só o Senar). O relatório <em>Funrural e Senar</em> sai mensal ou detalhado.</p>
+<figure><img src="imagens/72-funrural.png" alt="Apuração mensal do Funrural e Senar" loading="lazy">
+<figcaption>Funrural e Senar: a receita de cada mês, o que o comprador reteve e o que o produtor recolhe.</figcaption></figure>
+<div class="nota"><strong>Confira com o contador</strong>A apuração é uma prévia para a guia e para a conferência das retenções: alíquotas e enquadramento (produtor pessoa física, segurado especial, pessoa jurídica) devem ser confirmados pelo contador.</div>
+
+<h3 id="documentos-imovel">Documentos do imóvel</h3>
+<p><span class="caminho">Fiscal › Documentos do imóvel</span>. ITR, CAR, CCIR, CIB, licenças ambientais, outorgas de água e georreferenciamento de cada propriedade, com número, emissão, vencimento e situação. O relatório <em>Documentos do imóvel</em> separa os vencidos, os que vencem em até 60 dias e os pendentes, e os avisos por e-mail lembram 30 dias antes.</p>
+
+<h3 id="comercializacao">Contratos de venda, CPR e cotações</h3>
+<p><span class="caminho">Comercialização › Contratos de venda</span>. Cadastre o contrato ou a CPR (física ou financeira): comprador, safra (atividade), produto, quantidade, preço fixo ou <em>a fixar</em>, e o prazo de entrega. Na aba <strong>Fixações</strong>, registre cada fixação de preço; na aba <strong>Entregas</strong>, cada romaneio com a quantidade, o preço e a nota fiscal (valor bruto; informe o Funrural retido pelo comprador, se houver). Cada entrega aparece em <a href="#livro-caixa-operacoes">Lançar no livro caixa</a> com a origem <em>Venda da produção</em> e vai à safra do contrato (100%). Em <span class="caminho">Comercialização › Cotações</span>, registre o preço do produto por data: o relatório <em>Posição dos contratos</em> usa a última cotação para estimar o que falta fixar e entregar.</p>
+<figure><img src="imagens/73-contratos.png" alt="Lista de contratos de venda e CPR" loading="lazy">
+<figcaption>Contratos de venda e CPR. As fixações e as entregas ficam no próprio cadastro.</figcaption></figure>
+
+<h3 id="orcamento-safra">Orçamento da safra e ponto de equilíbrio</h3>
+<p><span class="caminho">Comercialização › Orçamentos da safra</span>. Para cada safra, informe a área, a produtividade e o preço esperados e, na aba <em>Itens</em>, o custo previsto por hectare em cada categoria (semente, fertilizante, defensivo, máquinas, mão de obra, arrendamento...). O relatório <em>Orçamento da safra</em> compara o previsto com o realizado (insumos aplicados, horas de máquina, mão de obra e despesas do caixa apropriadas à safra), calcula o <strong>ponto de equilíbrio</strong> (sacas por hectare e preço mínimo), mostra quanto da produção já foi vendida e simula o resultado com outros preços.</p>
+
+<h3 id="app-campo">App de campo</h3>
+<p><span class="caminho">Início › App de campo</span>, no celular. Abra uma vez com internet: os cadastros de apoio ficam guardados no aparelho. Depois, mesmo sem sinal, registre despesas, chuva, uso de máquina, abastecimento, aplicação de insumo, mão de obra, pesagem e vacinas: os apontamentos ficam na fila do aparelho e são enviados quando a conexão volta (ou em <em>Enviar agora</em>). Nada sai da fila sem a confirmação do servidor; o que for recusado fica na fila com o motivo. Os apontamentos seguem as regras e as permissões das telas do escritório e só aparecem as rotinas dos módulos contratados (Produtos e Frota).</p>
+<p><strong>Despesa pelo celular.</strong> Informe a propriedade, a data, a conta de despesa, o valor e, se quiser, o fornecedor, o número do documento e o histórico. Com o módulo <em>Livro Caixa</em>, a despesa vira um lançamento no caixa da propriedade (o exercício do ano precisa estar aberto). Com o <em>Financeiro</em>, aparece <em>Despesa a pagar</em>: ela vira uma conta a pagar (vencimento em branco = a data da compra) e o lançamento no caixa nasce da baixa no escritório. Só aparece para quem pode incluir no Caixa rural (ou em Contas a pagar e a receber, com o Financeiro).</p>
+<p><strong>Foto do comprovante.</strong> Na despesa, toque em <em>Foto do comprovante</em> para fotografar a nota ou o recibo (ou escolher uma imagem ou PDF, até 10 MB). A foto é reduzida no aparelho, fica na fila junto com a despesa e é anexada ao lançamento (ou à conta a pagar) quando a despesa é enviada. Se a despesa for gravada e a foto não, a fila mostra <em>gravado, falta enviar o comprovante</em> e só a foto é reenviada, sem duplicar a despesa.</p>
+<figure><img src="imagens/80-celular-despesa.png" alt="Despesa a pagar preenchida no celular, com o campo da foto do comprovante" loading="lazy" style="max-width:320px">
+<figcaption>Despesa a pagar no celular, com a foto do comprovante.</figcaption></figure>
+
+<p><strong>Modo celular.</strong> O botão <em>Modo celular</em> mostra só o app de campo, sem o menu, com botões grandes. <em>Sistema completo</em> volta para o menu.</p>
+<div class="nota"><strong>Cuidado</strong>Não limpe os dados do navegador do celular com apontamentos na fila: eles ainda não foram enviados.</div>
+
+<h3 id="celular">Instalar no celular</h3>
+<p>O Rural Web pode ser instalado no celular como um aplicativo, com ícone na tela inicial. Ele continua sendo o mesmo sistema; o endereço precisa ser o do servidor com <strong>https</strong>.</p>
+<ul>
+  <li><strong>Android (Chrome):</strong> abra o endereço do sistema, toque no menu (⋮) e em <em>Instalar app</em> ou <em>Adicionar à tela inicial</em>.</li>
+  <li><strong>iPhone (Safari):</strong> abra o endereço, toque em <em>Compartilhar</em> e em <em>Adicionar à Tela de Início</em>.</li>
+</ul>
+<p>Aberto pelo ícone num celular, o app entra direto no <em>modo celular</em> (só o app de campo). Segurar o ícone mostra o atalho <em>Apontamentos do campo</em>.</p>
+<p><strong>Sem internet.</strong> Depois de entrar e abrir o app de campo uma vez com internet, o aplicativo abre mesmo sem sinal: aparece o aviso <em>Sem conexão com o servidor</em> e só os apontamentos do campo, com os cadastros guardados no aparelho. Os apontamentos ficam na fila. Quando a conexão volta, o sistema entra sozinho e envia a fila. Se a sessão tiver expirado, entre de novo: a fila continua no aparelho e é enviada ao abrir o app de campo.</p>
+<figure><img src="imagens/81-celular-sem-internet.png" alt="App de campo sem internet, com um apontamento na fila" loading="lazy" style="max-width:320px">
+<figcaption>Sem internet: o aviso no alto e o apontamento guardado na fila.</figcaption></figure>
+<div class="nota"><strong>Celular compartilhado</strong>Use <em>Sair</em> ao terminar. Ao sair, e também quando a sessão termina por inatividade ou expira, o app deixa de abrir sem senha naquele aparelho: para usar sem internet de novo, entre com a senha e abra o app de campo com conexão (os apontamentos que estiverem na fila continuam guardados). Sem conexão, o app só mostra os cadastros de apoio já baixados; nenhum valor do caixa fica no aparelho.</div>
+
+<h3 id="avisos">Avisos por e-mail</h3>
+<p><span class="caminho">Geral › Avisos por e-mail</span>. Um e-mail por dia, a partir da hora escolhida em <em>Enviar a partir de</em> (padrão 7h), com o que vence nos próximos dias (antecedência configurável): contas a pagar e a receber, revisões e documentos da frota, reforços de vacina, documentos do imóvel, a guia do Funrural e as entregas de contratos — conforme os módulos contratados. <em>Enviar agora</em> manda o resumo na hora, para testar. Depende da configuração de e-mail do servidor.</p>
+<figure><img src="imagens/75-avisos.png" alt="Configuração dos avisos por e-mail e os avisos do dia" loading="lazy">
+<figcaption>Avisos por e-mail: a configuração e o que iria no e-mail de hoje.</figcaption></figure>
+
+<h3 id="pix">PIX das contas a receber</h3>
+<p>Com a <strong>chave PIX</strong> informada no cadastro da empresa, a conta a receber em aberto ganha o botão <em>Gerar PIX (copia e cola)</em>, com o valor do saldo. Envie o código ao cliente. O pagamento <strong>não baixa o título sozinho</strong>: confira no extrato (conciliação bancária) e registre a baixa, que lança no caixa.</p>
+
+<!-- ======================================================= -->
+<h2 id="usuarios"><span class="num">19.</span>Usuários</h2>
 <p><span class="caminho">Segurança › Usuários</span> (somente administradores). Cadastra quem acessa o sistema: o funcionário, o login, o nível (<em>Administrador</em> ou <em>Usuário</em>) e se está ativo.</p>
 <ul>
   <li>Para liberar um usuário novo, deixe a senha em branco: ele cria a própria senha no primeiro acesso.</li>
@@ -542,7 +865,7 @@
 <figcaption>Usuários.</figcaption></figure>
 
 <!-- ======================================================= -->
-<h2 id="permissoes"><span class="num">16.</span>Permissões de acesso</h2>
+<h2 id="permissoes"><span class="num">20.</span>Permissões de acesso</h2>
 <p><span class="caminho">Segurança › Permissões de acesso</span> (somente administradores). Administradores acessam tudo, em todas as empresas. Para o nível <em>Usuário</em>, escolha o usuário e a <strong>empresa</strong> e marque, em cada tela:</p>
 <ul>
   <li><strong>Acesso:</strong> a tela aparece no menu e o usuário pode pesquisar e consultar.</li>
@@ -554,7 +877,7 @@
 <figcaption>Permissões de um usuário na empresa escolhida.</figcaption></figure>
 
 <!-- ======================================================= -->
-<h2 id="auditoria"><span class="num">17.</span>Auditoria</h2>
+<h2 id="auditoria"><span class="num">21.</span>Auditoria</h2>
 <p><span class="caminho">Segurança › Auditoria</span>. Mostra quem fez o quê, quando e de onde. Tem três abas:</p>
 <ul>
   <li><strong>Alterações de dados:</strong> cada inclusão, alteração e exclusão em cadastros e movimentos, com o usuário, a data e hora, a origem, o registro e <strong>o que mudou</strong> (o valor antigo riscado e o novo ao lado). Em <em>Ver dados</em>, o registro completo.</li>
@@ -566,11 +889,26 @@
 <figcaption>Auditoria de todas as empresas, com a coluna da empresa.</figcaption></figure>
 
 <!-- ======================================================= -->
-<h2 id="licenca"><span class="num">18.</span>Licença de uso</h2>
+<h2 id="licenca"><span class="num">22.</span>Licença de uso</h2>
 <a class="ver-video" href="#video-licenca">▶ Ver o vídeo desta parte</a>
 <p>O WebRural funciona com uma <strong>licença de uso</strong> liberada pelo fornecedor, válida até uma data. Sem licença, vencida ou bloqueada, o sistema mostra uma tela com o motivo no lugar da entrada. <strong>Nenhum dado é perdido</strong>: depois de liberado, tudo volta como estava.</p>
 <figure><img src="imagens/55-licenca-bloqueio.png" alt="Tela de licença ainda não ativada, com o código da instalação e o formulário de ativação" loading="lazy" style="max-width:640px">
 <figcaption>Licença não ativada: o código desta instalação e o campo para o código de licença.</figcaption></figure>
+<h3 id="modulos">Módulos</h3>
+<p>A licença diz quais módulos estão contratados. A <strong>Base</strong> (cadastros, relatórios gerais, escritório, segurança) vem sempre; os demais aparecem no menu, nos relatórios e nos painéis só quando contratados. A situação da licença, em <span class="caminho">Segurança › Licença de uso</span>, lista os módulos liberados.</p>
+<table>
+  <thead><tr><th>Módulo</th><th>O que libera</th></tr></thead>
+  <tbody>
+    <tr><td>Livro Caixa Rural</td><td>Caixa rural, proprietários, zeramento, recálculo, LCDPR, imobilizado e conciliação bancária.</td></tr>
+    <tr><td>Financeiro</td><td>Contas a pagar e a receber, conciliação, financiamentos, fluxo de caixa, orçado x realizado e PIX (veja <a href="#financeiro">Financeiro</a>).</td></tr>
+    <tr><td>Produtos</td><td>Atividades e safras, insumos, talhões, chuvas, rebanho (gado e animais), mão de obra e resultado por atividade.</td></tr>
+    <tr><td>Frota</td><td>Máquinas e equipamentos, com o custo por hora levado às atividades.</td></tr>
+    <tr><td>Fiscal</td><td>Funrural e Senar e documentos do imóvel.</td></tr>
+    <tr><td>Comercialização</td><td>Contratos de venda e CPR, orçamento da safra e cotações.</td></tr>
+    <tr><td>App de campo</td><td>Apontamentos e despesas pelo celular, também sem internet, e o modo celular (as rotinas seguem os módulos Livro Caixa/Financeiro, Produtos e Frota).</td></tr>
+    <tr><td>Completa</td><td>Todos os módulos acima, inclusive os que forem lançados depois.</td></tr>
+  </tbody>
+</table>
 <h3>Liberar ou renovar</h3>
 <ol class="passos">
   <li>Copie o <strong>código desta instalação</strong> (algo como <code>RW-1A2B-3C4D-5E6F</code>) e envie ao fornecedor. Ele aparece na tela acima e, com o sistema liberado, em <span class="caminho">Segurança › Licença de uso</span>.</li>
@@ -590,7 +928,7 @@
 </details>
 
 <!-- ======================================================= -->
-<h2 id="rotina"><span class="num">19.</span>Rotina sugerida</h2>
+<h2 id="rotina"><span class="num">23.</span>Rotina sugerida</h2>
 <h4>Ao receber um cliente novo</h4>
 <ol>
   <li>Confira se está na empresa certa (alto do menu).</li>
@@ -603,6 +941,13 @@
   <li>Lance as receitas e despesas no <em>Caixa rural</em> ou importe planilhas e XML de notas.</li>
   <li>Registre o movimento do gado.</li>
   <li>Acompanhe pelo <em>Livro caixa</em> e por <em>Lançamentos dos proprietários</em>.</li>
+  <li>Com o Financeiro: baixe os títulos pagos e recebidos e importe o extrato OFX na <em>Conciliação bancária</em>.</li>
+  <li>Com as rotinas operacionais ou a Comercialização: passe o que ficou fora em <em>Lançar no livro caixa</em>.</li>
+</ol>
+<h4>Todo mês</h4>
+<ol>
+  <li>Com o Fiscal: confira a apuração do <em>Funrural e Senar</em> do mês anterior e a guia, que vence no dia 20.</li>
+  <li>Confira os <em>Avisos por e-mail</em> (ou a tela de avisos): contas, documentos do imóvel, revisões da frota, vacinas e entregas.</li>
 </ol>
 <h4>No fechamento do ano</h4>
 <ol>
@@ -612,7 +957,7 @@
 </ol>
 
 <!-- ======================================================= -->
-<h2 id="duvidas"><span class="num">20.</span>Dúvidas frequentes</h2>
+<h2 id="duvidas"><span class="num">24.</span>Dúvidas frequentes</h2>
 <h4>Não consigo entrar.</h4>
 <p>Confira o <kbd>Caps Lock</kbd>. Na 5ª senha errada o login fica bloqueado por 15 minutos. Se esqueceu a senha, peça ao administrador para inicializá-la.</p>
 <h4>“Você não tem acesso à empresa…”</h4>
@@ -627,6 +972,12 @@
 <p>O aviso amarelo no Caixa diz o motivo: o exercício pode estar encerrado, ainda não ter sido aberto nesta empresa, ou o seu usuário não tem permissão de incluir.</p>
 <h4>O valor de um proprietário está errado.</h4>
 <p>Confira o percentual dele no cliente, aba <em>Vínculos rurais</em>. Se a participação mudou, rode o <em>Recálculo de saldos</em> a partir da data da mudança.</p>
+<h4>Um grupo inteiro do menu não aparece (Financeiro, Frota, Fiscal...).</h4>
+<p>O módulo não está contratado na licença. Veja os módulos liberados em <a href="#modulos">Licença de uso › Módulos</a>.</p>
+<h4>Com o Financeiro, não consigo lançar no Caixa rural.</h4>
+<p>É assim mesmo: os lançamentos nascem da baixa dos títulos. Veja <a href="#financeiro">Financeiro</a>.</p>
+<h4>O cliente pagou o PIX, mas o título continua em aberto.</h4>
+<p>O PIX copia e cola não avisa o sistema. Confira no extrato (conciliação) e registre a baixa do título.</p>
 <h4>Não consigo excluir um cadastro.</h4>
 <p>Ele já está sendo usado. Em vez de excluir, inative-o (campo <em>Ativo</em>).</p>
 <h4>Como salvo um relatório em PDF?</h4>
